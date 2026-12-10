@@ -88,7 +88,7 @@ st.sidebar.header("1. Sampel Logam Panas")
 m_metal = st.sidebar.slider("Massa Logam (g)", 10, 500, 100)
 t_metal = st.sidebar.slider("Suhu Awal Logam (°C)", 20, 300, 150)
 metals = {"Tembaga (0.385)": 0.385, "Aluminium (0.897)": 0.897, "Besi (0.449)": 0.449}
-c_metal = metals[st.sidebar.selectbox("Jenis Logam (c dalam J/g°C)", list(metals.keys()))]
+c_metal = metals[st.sidebar.selectbox("Jenis c Logam (c dalam J/g°C)", list(metals.keys()))]
 
 st.sidebar.header("2. Sampel Air / Larutan")
 m_water = st.sidebar.slider("Massa Air Pelarut (g)", 50, 1000, 250)
